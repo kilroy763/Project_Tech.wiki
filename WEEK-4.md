@@ -12,5 +12,6 @@ Wanneer ik op de datingsite kom wil ik inloggen of registreren zodat ik matches 
 
 
 ### Sitemap
-[[https://github.com/kilroy763/Project_Tech/blob/master/Project%20tech/afbeeldingen/styleguide.jpg|alt=Styleguide]]
+
+[[https://github.com/kilroy763/Project_Tech/blob/master/Project%20tech/afbeeldingen/login.jpg|alt=Login]]
 

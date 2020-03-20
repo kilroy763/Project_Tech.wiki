@@ -1,4 +1,4 @@
-# Styleguide, Job story & Wireframe
+# Styleguide, Job story & Sitemap
 ## Max Mulder
 
 ### Styleguide
@@ -11,4 +11,6 @@ Ik heb mijn styleguide gemaakt op basis van de onderzochte dating websites. Ik h
 Wanneer ik op de datingsite kom wil ik inloggen of registreren zodat ik matches kan vinden die bij mij passen.
 
 
-### Wireframe
+### Sitemap
+[[https://github.com/kilroy763/Project_Tech/blob/master/Project%20tech/afbeeldingen/styleguide.jpg|alt=Styleguide]]
+

@@ -4,8 +4,8 @@
 Ik heb 4 dating sites onderzocht en gekeken naar hoe hun homepagina eruit ziet en wat daar uit te halen is voor als je nieuw komt op de webpagina. Ook heb ik gekeken naar wat voor kleuren ze gebruiken.
 Hieronder mijn onderzoek:
 
-![Formulier onderzoek 1](afbeeldingen/datingapponderzoek1.jpg)
-![Formulier onderzoek 2](afbeeldingen/datingapponderzoek2.jpg)
+![Formulier onderzoek 1](/afbeeldingen/datingapponderzoek1.jpg)
+![Formulier onderzoek 2](/afbeeldingen/datingapponderzoek2.jpg)
 
 
 ## Conclusie
